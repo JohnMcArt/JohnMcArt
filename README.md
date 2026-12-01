@@ -1,48 +1,55 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:08070A,35:1B0B24,65:531044,82:97152E,100:D71932&text=JohnMcArt&fontColor=F8EFF8&fontSize=58&fontAlignY=43&desc=CODE%20%2F%2F%20DESIGN%20%2F%2F%20A%20LITTLE%20CHAOS&descSize=13&descAlignY=68&animation=twinkling" width="100%" alt="JohnMcArt — identidade visual em preto, roxo e vermelho"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=240&color=0:09070D,35:160B22,65:4B1170,85:7B2CBF,100:C77DFF&text=JohnMcArt&fontColor=F8F0FF&fontSize=58&fontAlignY=40&desc=CÓDIGO%20%2F%2F%20DESIGN%20%2F%2F%20UM%20POUCO%20DE%20CAOS&descSize=13&descAlignY=67&animation=twinkling" width="100%" alt="JohnMcArt — identidade visual dark neon roxa"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=14&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=650&lines=I+MAKE+THINGS+WORK.+AND+LOOK+GOOD.;CODE%2C+DESIGN+AND+A+BIT+OF+CHAOS.;APRENDENDO+NA+PR%C3%81TICA.;STILL+FIGURING+THINGS+OUT." alt="Frases animadas"/>
+<br/>
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/01-LEARN-151018?style=flat-square&labelColor=722A85&color=151018" alt="Learn"/>
-<img src="https://img.shields.io/badge/02-BUILD-151018?style=flat-square&labelColor=A71942&color=151018" alt="Build"/>
-<img src="https://img.shields.io/badge/03-REINVENT-151018?style=flat-square&labelColor=722A85&color=151018" alt="Reinvent"/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=2800&pause=1000&color=C77DFF&center=true&vCenter=true&width=900&lines=EU+FA%C3%87O+AS+COISAS+FUNCIONAREM.;E+TAMB%C3%89M+FICAREM+BONITAS.;FRONT-END%2C+CRIATIVIDADE+E+PR%C3%81TICA.;APRENDENDO%2C+CRIANDO+E+EVOLUINDO." alt="Frases animadas"/>
 
 <br/><br/>
 
-[ SOBRE MIM ](#01--sobre-mim) · [ TECNOLOGIAS ](#02--arsenal-técnico) · [ PROJETOS ](#03--projetos) · [ GITHUB ](#04--github-activity) · [ CONTATO ](#05--conexões)
+<!-- AVATAR 8-BIT -->
+<img src="https://api.dicebear.com/9.x/pixel-art/svg?seed=JohnMcArt&backgroundColor=1a1026,2d1b45,4b1170,c77dff&eyes=variant01,variant04&mouth=happy01,smile01" width="140" alt="Avatar 8-bit"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/LEVEL%2001-APRENDER-140B1F?style=for-the-badge&labelColor=7B2CBF&color=140B1F" alt="Aprender"/>
+<img src="https://img.shields.io/badge/LEVEL%2002-CONSTRUIR-140B1F?style=for-the-badge&labelColor=A855F7&color=140B1F" alt="Construir"/>
+<img src="https://img.shields.io/badge/LEVEL%2003-REINVENTAR-140B1F?style=for-the-badge&labelColor=7B2CBF&color=140B1F" alt="Reinventar"/>
+
+<br/><br/>
+
+[ SOBRE MIM ](#01--sobre-mim) • [ TECNOLOGIAS ](#02--arsenal-técnico) • [ PROJETOS ](#03--projetos) • [ GITHUB ](#04--atividade-no-github) • [ CONTATO ](#05--conexões)
 
 </div>
 
 ---
 
-### `01 // SOBRE MIM`
+## `01 // SOBRE MIM`
 
-Oi! Sou o **JohnMcArt**, estudante de Informática para Internet e desenvolvedor com foco em **Front-end**. Gosto de transformar ideias em interfaces funcionais, responsivas e visualmente consistentes, valorizando usabilidade, acessibilidade e atenção aos detalhes.
+Oi! Eu sou o **JohnMcArt**, estudante de **Informática para Internet** e desenvolvedor com foco em **Front-end**.
 
-Também tenho conhecimentos práticos de **Back-end e bancos de dados**, o que me permite compreender o funcionamento da aplicação além da interface: regras de negócio, integração com dados e estruturação de sistemas web. Desenvolvo meus conhecimentos por meio de projetos, testes e melhoria contínua.
+Gosto de transformar ideias em interfaces **funcionais**, **responsivas** e **visualmente consistentes**, sempre valorizando **usabilidade**, **acessibilidade** e atenção aos detalhes.
 
-Busco oportunidades para contribuir com projetos reais, aprender com outras pessoas da área e evoluir como desenvolvedor.
+Também tenho conhecimentos práticos em **Back-end** e **bancos de dados**, o que me ajuda a entender não só a interface, mas também o funcionamento completo da aplicação: regras de negócio, integração com dados e estruturação de sistemas web.
 
-**A little bit about me, in English:**
+Estou em constante evolução por meio de **projetos**, **testes**, **prática** e **aprendizado contínuo**.
 
-I'm a Brazilian student and developer focused on **Front-end development**, with practical knowledge of back-end technologies and databases. I enjoy building responsive, accessible interfaces and understanding how the full application works, from the user experience to data management.
-
-I'm looking for opportunities to contribute, learn from a team and keep growing through real-world projects.
+### `Mini bio rápida`
+- 🎓 Estudante de Informática para Internet  
+- 💻 Foco principal em **Front-end**  
+- 🧠 Conhecimentos em **Back-end** e **Banco de Dados**  
+- 🎨 Interesse em design, organização visual e experiência do usuário  
+- 🚀 Buscando aprender, colaborar e participar de projetos reais  
 
 ---
 
-### `02 // ARSENAL TÉCNICO`
+## `02 // ARSENAL TÉCNICO`
 
-**`01 / FRONT-END — FOCO PRINCIPAL`**
+### **`01 / FRONT-END — FOCO PRINCIPAL`**
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark&perline=4" alt="HTML, CSS, JavaScript e TypeScript"/>
-
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark&perline=4" alt="HTML, CSS, JavaScript e TypeScript"/>
 </div>
 
 | CATEGORIA | TECNOLOGIAS |
@@ -52,12 +59,10 @@ I'm looking for opportunities to contribute, learn from a team and keep growing 
 
 ---
 
-**`02 / BACK-END & BANCO DE DADOS`**
+### **`02 / BACK-END & BANCO DE DADOS`**
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,django,php,mysql&theme=dark&perline=4" alt="Python, Django, PHP e MySQL"/>
-
+  <img src="https://skillicons.dev/icons?i=python,django,php,mysql&theme=dark&perline=4" alt="Python, Django, PHP e MySQL"/>
 </div>
 
 | CATEGORIA | TECNOLOGIAS |
@@ -68,29 +73,25 @@ I'm looking for opportunities to contribute, learn from a team and keep growing 
 
 ---
 
-**`03 / FERRAMENTAS & FLUXO DE TRABALHO`**
+### **`03 / FERRAMENTAS & FLUXO DE TRABALHO`**
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark&perline=4" alt="Git, GitHub, Visual Studio Code e Visual Studio"/>
-
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark&perline=4" alt="Git, GitHub, VS Code e Visual Studio"/>
 </div>
 
 | CATEGORIA | FERRAMENTAS |
 |:--|:--|
 | `VERSIONAMENTO` | Git · GitHub |
 | `DESENVOLVIMENTO` | Visual Studio Code · Visual Studio |
-| `PROTOTIPAGEM E MODELAGEM` | UML · Diagramas de classes |
-| `MÉTODOS E PRÁTICAS` | Desenvolvimento incremental · Testes e depuração · Organização e documentação de projetos |
+| `MODELAGEM` | UML · Diagramas de classes |
+| `PRÁTICAS` | Desenvolvimento incremental · Testes · Depuração · Documentação |
 
 ---
 
-**`04 / PROJETOS CRIATIVOS & EXPERIMENTAIS`**
+### **`04 / PROJETOS CRIATIVOS & EXPERIMENTAIS`**
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=robloxstudio,wordpress,arduino&theme=dark&perline=3" alt="Roblox Studio, WordPress e Arduino"/>
-
+  <img src="https://skillicons.dev/icons?i=wordpress,arduino,robloxstudio&theme=dark&perline=3" alt="WordPress, Arduino e Roblox Studio"/>
 </div>
 
 | CATEGORIA | FERRAMENTAS |
@@ -99,18 +100,18 @@ I'm looking for opportunities to contribute, learn from a team and keep growing 
 | `PUBLICAÇÃO WEB` | WordPress |
 | `IOT / HARDWARE` | ESP32 · Arduino |
 
-<sub>As tecnologias listadas refletem ferramentas e conhecimentos explorados em estudos e projetos, com níveis de experiência que variam conforme a tecnologia.</sub>
+<sub>As tecnologias listadas refletem ferramentas e conhecimentos explorados em estudos e projetos, com níveis de experiência variados.</sub>
 
 ---
 
-### `03 // PROJETOS`
+## `03 // PROJETOS`
 
-Projetos acadêmicos e pessoais que representam minha experiência prática com desenvolvimento web, acessibilidade e tecnologia educacional.
+Projetos acadêmicos e pessoais que representam minha experiência prática com **desenvolvimento web**, **acessibilidade**, **educação** e **tecnologia**.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/PROJECTS-151018?style=for-the-badge&logo=github&logoColor=C77DFF&labelColor=151018" alt="Projetos"/>
-<img src="https://img.shields.io/badge/IN_PROGRESS-A71942?style=for-the-badge&logoColor=FFFFFF&labelColor=151018" alt="Projetos em desenvolvimento"/>
+<img src="https://img.shields.io/badge/PROJETOS-140B1F?style=for-the-badge&logo=github&logoColor=C77DFF&labelColor=140B1F" alt="Projetos"/>
+<img src="https://img.shields.io/badge/EM%20DESENVOLVIMENTO-7B2CBF?style=for-the-badge&logoColor=FFFFFF&labelColor=140B1F" alt="Projetos em desenvolvimento"/>
 
 </div>
 
@@ -137,7 +138,7 @@ O projeto reúne modelagem de dados e funcionalidades de gestão escolar, conect
 </td>
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/02-PAGIN%C3%81RIO-24102D?style=for-the-badge&logo=bookstack&logoColor=C77DFF" alt="Paginário"/>
+<img src="https://img.shields.io/badge/02-PAGINÁRIO-24102D?style=for-the-badge&logo=bookstack&logoColor=C77DFF" alt="Paginário"/>
 
 ### 📚 Paginário
 
@@ -154,24 +155,24 @@ Biblioteca digital para organizar livros e informações em banco de dados, com 
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/03-A11Y_PARA_TODOS-24102D?style=for-the-badge&logo=accessibility&logoColor=C77DFF" alt="A11Y para Todos"/>
+<img src="https://img.shields.io/badge/03-A11Y%20PARA%20TODOS-24102D?style=for-the-badge&logo=accessibility&logoColor=C77DFF" alt="A11Y para Todos"/>
 
 ### ♿ A11Y para Todos
 
 **Acessibilidade Digital e Web para Todos**
 
-Uma experiência educativa e interativa sobre acessibilidade digital, inclusão e construção de uma Web que possa ser utilizada por mais pessoas.
+Uma experiência educativa e interativa sobre acessibilidade digital, inclusão e construção de uma web que possa ser utilizada por mais pessoas.
 
 O projeto aborda barreiras que dificultam o acesso à internet, apresentando o tema por meio de recursos educativos e atividades interativas.
 
 <details>
 <summary>O que tem no projeto?</summary>
 
-- Site educativo e interativo
-- Quiz e jogo educativo
-- Padlet
-- Orientações sobre WCAG
-- VLibras
+- Site educativo e interativo  
+- Quiz e jogo educativo  
+- Padlet  
+- Orientações sobre WCAG  
+- VLibras  
 
 </details>
 
@@ -182,7 +183,7 @@ O projeto aborda barreiras que dificultam o acesso à internet, apresentando o t
 </td>
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/04-GUARDI%C3%95ES_DO_ECA-5A153B?style=for-the-badge&logo=scratch&logoColor=FFFFFF" alt="Guardiões do ECA"/>
+<img src="https://img.shields.io/badge/04-GUARDIÕES%20DO%20ECA-5A153B?style=for-the-badge&logo=scratch&logoColor=FFFFFF" alt="Guardiões do ECA"/>
 
 ### 🛡️ Guardiões do ECA
 
@@ -204,19 +205,19 @@ A proposta é aproximar crianças e adolescentes dos direitos garantidos pelo Es
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/04_FEATURED_PROJECTS-151018?style=for-the-badge&logo=github&logoColor=C77DFF" alt="Quatro projetos em destaque"/>
+<img src="https://img.shields.io/badge/04%20PROJETOS%20EM%20DESTAQUE-140B1F?style=for-the-badge&logo=github&logoColor=C77DFF" alt="Quatro projetos em destaque"/>
 
 <br/><br/>
 
 <a href="https://github.com/JohnMcArt?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-211127?style=for-the-badge&logo=github&logoColor=C77DFF&labelColor=211127" alt="Explorar todos os projetos"/>
+  <img src="https://img.shields.io/badge/EXPLORAR%20TODOS%20OS%20PROJETOS-211127?style=for-the-badge&logo=github&logoColor=C77DFF&labelColor=211127" alt="Explorar todos os projetos"/>
 </a>
 
 </div>
 
 ---
 
-### `04 // GITHUB ACTIVITY`
+## `04 // ATIVIDADE NO GITHUB`
 
 <div align="center">
 
@@ -234,31 +235,32 @@ A proposta é aproximar crianças e adolescentes dos direitos garantidos pelo Es
 
 ---
 
-### `05 // CONEXÕES`
+## `05 // CONEXÕES`
 
-**MAKING THINGS, LEARNING THINGS, STARTING OVER.**
-
+**CRIANDO, APRENDENDO E RECOMEÇANDO.**  
 *Um projeto de cada vez.*
 
 <div align="center">
 
 <a href="https://github.com/JohnMcArt">
-<img src="https://img.shields.io/badge/GITHUB-211127?style=for-the-badge&logo=github&logoColor=C77DFF" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GITHUB-211127?style=for-the-badge&logo=github&logoColor=C77DFF" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/joaomcart/">
-<img src="https://img.shields.io/badge/LINKEDIN-211127?style=for-the-badge&logo=linkedin&logoColor=C77DFF" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LINKEDIN-211127?style=for-the-badge&logo=linkedin&logoColor=C77DFF" alt="LinkedIn"/>
 </a>
 <a href="mailto:bastosdasilvajoaopedro@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-211127?style=for-the-badge&logo=gmail&logoColor=F04452" alt="E-mail"/>
+  <img src="https://img.shields.io/badge/EMAIL-211127?style=for-the-badge&logo=gmail&logoColor=F04452" alt="E-mail"/>
 </a>
 <a href="https://johnmcart.github.io/meu-portifolio/">
-<img src="https://img.shields.io/badge/PORTFOLIO-211127?style=for-the-badge&logo=firefoxbrowser&logoColor=F04452" alt="Portfólio"/>
+  <img src="https://img.shields.io/badge/PORTFÓLIO-211127?style=for-the-badge&logo=firefoxbrowser&logoColor=F04452" alt="Portfólio"/>
 </a>
 
 <br/><br/>
 
-<sub>OPEN TO OPPORTUNITIES · COLLABORATIONS · NEW PROJECTS</sub>
+<sub>ABERTO A OPORTUNIDADES · COLABORAÇÕES · NOVOS PROJETOS</sub>
 
-<sub>© 2026 JohnMcArt — CODE // DESIGN // A LITTLE CHAOS</sub>
+<br/>
+
+<sub>© 2026 JohnMcArt — CÓDIGO // DESIGN // UM POUCO DE CAOS</sub>
 
 </div>
