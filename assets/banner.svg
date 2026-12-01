@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-label="JohnMcArt — Código, Design, Um pouco de tudo">
+<defs><linearGradient id="bg"><stop stop-color="#09070f"/><stop offset=".5" stop-color="#21102f"/><stop offset="1" stop-color="#10091e"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b05af5" stroke-opacity=".09"/></pattern></defs>
+<path fill="url(#bg)" d="M0 0H960V220H0z"/><path fill="url(#grid)" d="M0 0H960V220H0z"/>
+<path d="M16 60V16H60M900 16H944V60M16 160V204H60M900 204H944V160" fill="none" stroke="#a855f7" stroke-width="4"/>
+<path d="M80 110h8v-8h8v-8h8v8h8v8h8v8h-8v8h-8v8h-8v-8h-8v-8h-8zM840 110h8v-8h8v-8h8v8h8v8h8v8h-8v8h-8v8h-8v-8h-8v-8h-8z" fill="#a855f7"/>
+<g fill="#c77dff" opacity=".6"><rect x="150" y="44" width="5" height="5"/><rect x="800" y="46" width="7" height="7"/><rect x="202" y="170" width="5" height="5"/><rect x="760" y="178" width="5" height="5"/><rect x="355" y="25" width="4" height="4"/></g>
+<text x="480" y="48" text-anchor="middle" font-family="monospace" font-size="13" letter-spacing="4" fill="#c77dff">◆ MODO CRIATIVO ◆</text>
+<text x="483" y="113" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="64" fill="#682a99">JohnMcArt</text>
+<text x="480" y="109" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="64" fill="#f4eaff">JohnMcArt</text>
+<text x="480" y="151" text-anchor="middle" font-family="monospace" font-size="18" fill="#d8b4fe">CÓDIGO // DESIGN // UM POUCO DE TUDO</text>
+<path d="M360 181h240" stroke="#542579" stroke-width="2"/><path d="M460 181h40" stroke="#c77dff" stroke-width="4"/>
+</svg>

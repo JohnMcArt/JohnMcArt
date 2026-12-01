@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 210" role="img" aria-label="Mapa espectral de contribuições">
+<rect width="960" height="210" rx="8" fill="#0d0914"/>
+<path d="M12 36V12H36 M924 12H948V36 M12 174V198H36 M924 198H948V174" stroke="#a855f7" stroke-width="3" fill="none"/>
+<g font-family="monospace" fill="#d8b4fe"><text x="32" y="29" font-size="15">MAPA ESPECTRAL // CONTRIBUIÇÕES</text>
+<text x="928" y="29" text-anchor="end" font-size="12">-- contribuições</text></g>
+<text x="480" y="94" text-anchor="middle" font-family="monospace" font-size="15" fill="#e9d5ff">Aguardando a primeira invocação do GitHub Actions.</text>
+<g><animateTransform attributeName="transform" type="translate" values="32 171; 450 163; 900 171; 450 163; 32 171" dur="14s" repeatCount="indefinite"/><path d="M4 0H16V4H20V20H16V16H12V20H8V16H4V20H0V4H4Z" fill="#c77dff"/><path d="M4 6H8V10H4ZM12 6H16V10H12Z" fill="#160b24"/><rect x="-8" y="8" width="3" height="3" fill="#a855f7"/></g>
+<rect x="720" y="185" width="13" height="13" fill="#21172e"/>
+<rect x="737" y="185" width="13" height="13" fill="#492368"/>
+<rect x="754" y="185" width="13" height="13" fill="#7835aa"/>
+<rect x="771" y="185" width="13" height="13" fill="#ab55ec"/>
+<rect x="788" y="185" width="13" height="13" fill="#e1a0ff"/>
+<g font-family="monospace" font-size="10" fill="#d8b4fe"><text x="708" y="195" text-anchor="end">Menos</text><text x="813" y="195">Mais</text></g></svg>
