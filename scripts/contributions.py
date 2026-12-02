@@ -1,4 +1,3 @@
-"""Render public GitHub contribution calendar as a spectral 8-bit map."""
 import json, os, urllib.request
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -16,7 +15,6 @@ def render(weeks=None, total=None):
             for day in week['contributionDays']:
                 x,y=30+i*17,45+day['weekday']*17
                 out.append(f'<rect x="{x}" y="{y}" width="13" height="13" fill="{palette[levels[day["contributionLevel"]]]}"><title>{escape(day["date"])}: {day["contributionCount"]} contribuições</title></rect>')
-    # Spirit moves along the calendar, without altering the real data.
     out.append('<g><animateTransform attributeName="transform" type="translate" values="32 171; 450 163; 900 171; 450 163; 32 171" dur="14s" repeatCount="indefinite"/><path d="M4 0H16V4H20V20H16V16H12V20H8V16H4V20H0V4H4Z" fill="#c77dff"/><path d="M4 6H8V10H4ZM12 6H16V10H12Z" fill="#160b24"/><rect x="-8" y="8" width="3" height="3" fill="#a855f7"/></g>')
     for i,c in enumerate(palette): out.append(f'<rect x="{720+i*17}" y="185" width="13" height="13" fill="{c}"/>')
     out.append('<g font-family="monospace" font-size="10" fill="#d8b4fe"><text x="708" y="195" text-anchor="end">Menos</text><text x="813" y="195">Mais</text></g></svg>')
